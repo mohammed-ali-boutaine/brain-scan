@@ -2,3 +2,4 @@ data/
 main-data/
 .todo
 .idea/
+*.h5
